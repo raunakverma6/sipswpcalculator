@@ -8,6 +8,21 @@ This is a full-stack investment calculator application built with React, Express
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes (Latest)
+
+**Date: January 31, 2025**
+- Built complete SIP & SWP calculator application as requested
+- Implemented real-time calculations with instant results on input changes
+- Added interactive charts (line charts, pie charts, area charts) using Recharts
+- Created PDF export functionality using jsPDF with formatted reports
+- Added CSV export capability for data analysis
+- Implemented dark/light theme toggle with localStorage persistence
+- Built responsive design optimized for mobile and desktop
+- Added accessibility features including keyboard navigation and ARIA labels
+- Created comprehensive error handling and input validation
+- Added scenario comparison section with different risk profiles
+- Included disclaimer section for financial advice compliance
+
 ## System Architecture
 
 ### Frontend Architecture
